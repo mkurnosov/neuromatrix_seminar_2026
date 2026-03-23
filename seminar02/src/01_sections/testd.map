@@ -1,0 +1,1706 @@
+Archive member included because of file (symbol)
+
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_impl.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                              (--whole-archive)
+/opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(breakpoints.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(regs.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(rsp.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(utilities.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_shift.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_setup.o)
+                              (--whole-archive)
+/usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o)
+                              (--whole-archive)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(arsh32.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (ARShift32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(div32.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (IDiv32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(div64.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o) (UDiv64)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(lsh32.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o) (LShift32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(lsh64.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o) (LShift64)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mod32.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o) (IMod32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mod64.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o) (UMod64)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mul32.o)
+                              /tmp/cchF80GN.o (Mul32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(rsh32.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (RShift32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(fdiv.o)
+                              /tmp/cchF80GN.o (FDiv)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(ftod.o)
+                              /tmp/cchF80GN.o (ConvFtoD)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(u64tof.o)
+                              /tmp/cchF80GN.o (ConvU64toF)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o (_atexit)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o (_exit)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o) (__global_impure_ptr)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memcpy.o)
+                              /tmp/cchF80GN.o (_memcpy)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memset.o)
+                              /tmp/cchF80GN.o (_memset)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+                              /tmp/cchF80GN.o (_printf)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (_putchar)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+                              /tmp/cchF80GN.o (_puts)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o) (_errno)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (_sprintf)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+                              /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj) (_strcpy)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o) (_strlen)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o) (_strncpy)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o) (__svfprintf_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o) (__vfprintf_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+                              /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o) (_vsnprintf)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o) (___swsetup_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o) (___register_exitproc)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o) (___call_exitprocs)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (__dtoa_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o) (__fflush_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o) (___sinit)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o) (___sfvwrite_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o) (__fwalk_reent)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (__localeconv_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o) (___smakebuf_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (_malloc)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o) (___default_morecore)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (_memchr)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o) (_memmove)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o) (__heap)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (__Balloc)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o) (__putc_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o) (_realloc)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (___fpclassifyd)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o) (___sread)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o) (_strcmp)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (___ssprint_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o) (___sprint_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o) (___swbuf_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o) (__write_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o) (_calloc)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o) (__close_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o) (__fclose_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o) (__fputwc_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o) (_free)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o) (__fstat_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o) (__isatty_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o) (__lseek_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o) (__read_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o) (__wcrtomb_r)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o) (___wctomb)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(rsh64.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (RShift64)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dadd.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (DAdd)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dcmp.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o) (DCmp)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(ddiv.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (DDiv)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dmul.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (DMul)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dtoi32.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (ConvDtoI32)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(i32tod.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (ConvI32toD)
+/usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(u32tod.o)
+                              /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o) (ConvU32toD)
+
+Allocating common symbols
+Common symbol       size              file
+
+___free_hook        0x4               /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+_stub_buffer        0x8008            /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+_errno              0x4               /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+NMMB0            0x0000000000000200 0x0000000000003e00
+NMMB1            0x0000000000004000 0x0000000000004000
+NMMB2            0x0000000000008000 0x0000000000004000
+NMMB3            0x000000000000c000 0x0000000000004000
+NMMB4            0x0000000000010000 0x0000000000004000
+NMMB5            0x0000000000014000 0x0000000000004000
+NMMB6            0x0000000000018000 0x0000000000004000
+NMMB7            0x000000000001c000 0x0000000000004000
+EMI_CPU          0x00000000000d0000 0x0000000007f30000
+*default*        0x0000000000000000 0x3fffffffffffffff
+
+Linker script and memory map
+
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crti.o
+LOAD /tmp/cchF80GN.o
+LOAD /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a
+LOAD /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a
+LOAD /usr/local/rc_module/board-nm_card/lib/libnmc_io.a
+LOAD /opt/nmc-devkit/lib/libprintx-nmc4.a
+LOAD /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a
+
+.init           0x00000000000d0000        0xc
+ *(.init)
+ .init          0x00000000000d0000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crti.o
+                0x00000000000d0000                _init
+ .init          0x00000000000d0000        0x4 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .init          0x00000000000d0004        0x4 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+ .init          0x00000000000d0008        0x4 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crtn.o
+
+.fini           0x00000000000d000c        0xc
+ *(.fini)
+ .fini          0x00000000000d000c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crti.o
+                0x00000000000d000c                _fini
+ .fini          0x00000000000d000c        0x4 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .fini          0x00000000000d0010        0x4 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+ .fini          0x00000000000d0014        0x4 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crtn.o
+
+.libc
+ *libc.a:*(.text* .data* .bss*)
+
+.libg           0x00000000000d0018     0xb1f4
+ *libg.a:*(.text* .data* .bss*)
+ .text          0x00000000000d0018        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+ .data          0x00000000000d0018        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+ .bss           0x00000000000d0018        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+ .text._atexit  0x00000000000d0018       0x24 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+                0x00000000000d0018                _atexit
+ .text          0x00000000000d003c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+ .data          0x00000000000d003c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+ .bss           0x00000000000d003c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+ .text._exit    0x00000000000d003c       0x36 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+                0x00000000000d003c                _exit
+ .text          0x00000000000d0072        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+ .data          0x00000000000d0074        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+ .bss           0x00000000000d0074        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+ .data.__impure_ptr
+                0x00000000000d0074        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+                0x00000000000d0074                __impure_ptr
+ .data._impure_data
+                0x00000000000d0076       0x3c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+ .text          0x00000000000d00b2       0x90 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memcpy.o)
+                0x00000000000d00b2                _memcpy
+ .data          0x00000000000d0142        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memcpy.o)
+ .bss           0x00000000000d0142        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memcpy.o)
+ .text          0x00000000000d0142       0x4e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memset.o)
+                0x00000000000d0142                _memset
+ .data          0x00000000000d0190        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memset.o)
+ .bss           0x00000000000d0190        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memset.o)
+ .text          0x00000000000d0190        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+ .data          0x00000000000d0190        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+ .bss           0x00000000000d0190        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+ .text.__printf_r
+                0x00000000000d0190       0x6e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+                0x00000000000d0190                __printf_r
+ .text._printf  0x00000000000d01fe       0x6c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+                0x00000000000d01fe                _printf
+ .text          0x00000000000d026a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+ .data          0x00000000000d026a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+ .bss           0x00000000000d026a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+ .text.__putchar_r
+                0x00000000000d026a       0x66 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+                0x00000000000d026a                __putchar_r
+ .text._putchar
+                0x00000000000d02d0       0x66 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+                0x00000000000d02d0                _putchar
+ .text          0x00000000000d0336        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+ .data          0x00000000000d0338        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+ .bss           0x00000000000d0338        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+ .text.__puts_r
+                0x00000000000d0338       0x94 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+                0x00000000000d0338                __puts_r
+ .text._puts    0x00000000000d03cc       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+                0x00000000000d03cc                _puts
+ .text          0x00000000000d03e6        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+ .data          0x00000000000d03e6        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+ .bss           0x00000000000d03e6        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+ .text._cleanup_glue
+                0x00000000000d03e6       0x42 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+                0x00000000000d03e6                _cleanup_glue
+ .text.__reclaim_reent
+                0x00000000000d0428      0x14a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+                0x00000000000d0428                __reclaim_reent
+ .text          0x00000000000d0572        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+ .data          0x00000000000d0572        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+ .bss           0x00000000000d0572        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+ .text.__sprintf_r
+                0x00000000000d0572       0x3e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+                0x00000000000d0572                __sprintf_r
+ .text._sprintf
+                0x00000000000d05b0       0x3e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+                0x00000000000d05b0                _sprintf
+ .text          0x00000000000d05ee        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+ .data          0x00000000000d05ee        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+ .bss           0x00000000000d05ee        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+ .text._strcpy  0x00000000000d05ee       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+                0x00000000000d05ee                _strcpy
+ .text          0x00000000000d060c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+ .data          0x00000000000d060c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+ .bss           0x00000000000d060c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+ .text._strlen  0x00000000000d060c       0x24 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+                0x00000000000d060c                _strlen
+ .text          0x00000000000d0630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+ .data          0x00000000000d0630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+ .bss           0x00000000000d0630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+ .text._strncpy
+                0x00000000000d0630       0x58 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+                0x00000000000d0630                _strncpy
+ .text          0x00000000000d0688       0x3c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+ .data          0x00000000000d06c4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+ .bss           0x00000000000d06c4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+ .text.__svfprintf_r
+                0x00000000000d06c4     0x199a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+                0x00000000000d06c4                __svfprintf_r
+ .text          0x00000000000d205e       0x3c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+ .data          0x00000000000d209a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+ .bss           0x00000000000d209a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+ .text.__vfprintf_r
+                0x00000000000d209a     0x1ac2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+                0x00000000000d209a                __vfprintf_r
+ .text._vfprintf
+                0x00000000000d3b5c       0x22 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+                0x00000000000d3b5c                _vfprintf
+ .text.___sbprintf
+                0x00000000000d3b7e       0x82 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+ .text          0x00000000000d3c00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+ .data          0x00000000000d3c00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+ .bss           0x00000000000d3c00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+ .text.__vsnprintf_r
+                0x00000000000d3c00       0x96 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+                0x00000000000d3c00                __vsnprintf_r
+ .text._vsnprintf
+                0x00000000000d3c96       0x2c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+                0x00000000000d3c96                _vsnprintf
+ .text          0x00000000000d3cc2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+ .data          0x00000000000d3cc2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+ .bss           0x00000000000d3cc2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+ .text.___swsetup_r
+                0x00000000000d3cc2      0x158 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+                0x00000000000d3cc2                ___swsetup_r
+ .text          0x00000000000d3e1a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+ .data          0x00000000000d3e1a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+ .bss           0x00000000000d3e1a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+ .text.___register_exitproc
+                0x00000000000d3e1a      0x10e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+                0x00000000000d3e1a                ___register_exitproc
+ .data.___atexit_dummy
+                0x00000000000d3f28        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+                0x00000000000d3f28                ___atexit_dummy
+ .text          0x00000000000d3f2a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+ .data          0x00000000000d3f2a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+ .bss           0x00000000000d3f2a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+ .text.___call_exitprocs
+                0x00000000000d3f2a      0x156 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+                0x00000000000d3f2a                ___call_exitprocs
+ .text          0x00000000000d4080       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+ .data          0x00000000000d4090        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+ .bss           0x00000000000d4090        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+ .text._quorem  0x00000000000d4090      0x12e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+ .text.__dtoa_r
+                0x00000000000d41be     0x1694 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+                0x00000000000d41be                __dtoa_r
+ .text          0x00000000000d5852        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+ .data          0x00000000000d5852        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+ .bss           0x00000000000d5852        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+ .text.___sflush_r
+                0x00000000000d5852      0x292 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+                0x00000000000d5852                ___sflush_r
+ .text.__fflush_r
+                0x00000000000d5ae4       0xa2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+                0x00000000000d5ae4                __fflush_r
+ .text._fflush  0x00000000000d5b86       0x34 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+                0x00000000000d5b86                _fflush
+ .text          0x00000000000d5bba        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+ .data          0x00000000000d5bba        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+ .bss           0x00000000000d5bba        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+ .text.__cleanup_r
+                0x00000000000d5bba       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000d5bba                __cleanup_r
+ .text.___sfmoreglue
+                0x00000000000d5bd4       0x4e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000d5bd4                ___sfmoreglue
+ .text.__cleanup
+                0x00000000000d5c22       0x16 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000d5c22                __cleanup
+ .text.___sinit
+                0x00000000000d5c38      0x1f8 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000d5c38                ___sinit
+ .text.___sfp   0x00000000000d5e30       0xd0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000d5e30                ___sfp
+ .text          0x00000000000d5f00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+ .data          0x00000000000d5f00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+ .bss           0x00000000000d5f00        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+ .text.___sfvwrite_r
+                0x00000000000d5f00      0x42c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+                0x00000000000d5f00                ___sfvwrite_r
+ .text          0x00000000000d632c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+ .data          0x00000000000d632c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+ .bss           0x00000000000d632c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+ .text.__fwalk  0x00000000000d632c       0x70 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+                0x00000000000d632c                __fwalk
+ .text.__fwalk_reent
+                0x00000000000d639c       0x74 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+                0x00000000000d639c                __fwalk_reent
+ .text          0x00000000000d6410        0xc /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .data          0x00000000000d641c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .bss           0x00000000000d641c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .text.__setlocale_r
+                0x00000000000d641c       0x5c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d641c                __setlocale_r
+ .text.___locale_charset
+                0x00000000000d6478        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6478                ___locale_charset
+ .text.___locale_mb_cur_max
+                0x00000000000d647e        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d647e                ___locale_mb_cur_max
+ .text.___locale_msgcharset
+                0x00000000000d6484        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6484                ___locale_msgcharset
+ .text.___locale_cjk_lang
+                0x00000000000d648a        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d648a                ___locale_cjk_lang
+ .text.__localeconv_r
+                0x00000000000d6490        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6490                __localeconv_r
+ .text._setlocale
+                0x00000000000d6496       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6496                _setlocale
+ .text._localeconv
+                0x00000000000d64b4        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d64b4                _localeconv
+ .data._lc_message_charset
+                0x00000000000d64ba       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .data._lc_ctype_charset
+                0x00000000000d64da       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .data._lconv   0x00000000000d64fa       0x18 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .data.__PathLocale
+                0x00000000000d6512        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6512                __PathLocale
+ .data.___mlocale_changed
+                0x00000000000d6514        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6514                ___mlocale_changed
+ .data.___nlocale_changed
+                0x00000000000d6516        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6516                ___nlocale_changed
+ .data.___mb_cur_max
+                0x00000000000d6518        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+                0x00000000000d6518                ___mb_cur_max
+ .text          0x00000000000d651a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+ .data          0x00000000000d651a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+ .bss           0x00000000000d651a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+ .text.___smakebuf_r
+                0x00000000000d651a      0x116 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+                0x00000000000d651a                ___smakebuf_r
+ .text          0x00000000000d6630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .data          0x00000000000d6630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .bss           0x00000000000d6630        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .text._align   0x00000000000d6630       0x6e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .text._morecore
+                0x00000000000d669e      0x188 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .text.___malloc_internal
+                0x00000000000d6826      0x42c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6826                ___malloc_internal
+ .text._nmc_malloc_set_heap
+                0x00000000000d6c52        0xc /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6c52                _nmc_malloc_set_heap
+ .text._nmc_malloc_get_heap
+                0x00000000000d6c5e        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6c5e                _nmc_malloc_get_heap
+ .text._malloc  0x00000000000d6c64       0x4e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6c64                _malloc
+ .text._malloc0
+                0x00000000000d6cb2       0x1c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6cb2                _malloc0
+ .text._malloc1
+                0x00000000000d6cce       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6cce                _malloc1
+ .text._malloc2
+                0x00000000000d6ce8       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6ce8                _malloc2
+ .text._malloc3
+                0x00000000000d6d02       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d02                _malloc3
+ .text.__malloc
+                0x00000000000d6d1c       0x14 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d1c                __malloc
+ .text.__free   0x00000000000d6d30       0x14 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d30                __free
+ .text.__realloc
+                0x00000000000d6d44       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d44                __realloc
+ .text.__malloc_r
+                0x00000000000d6d5e       0x14 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d5e                __malloc_r
+ .text.__calloc_r
+                0x00000000000d6d72       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d72                __calloc_r
+ .text.__realloc_r
+                0x00000000000d6d8c       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6d8c                __realloc_r
+ .text.__free_r
+                0x00000000000d6da6       0x14 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6da6                __free_r
+ .data._nmc_current_heap
+                0x00000000000d6dba        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .data.__hcb_arr
+                0x00000000000d6dbc      0x320 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000d6dbc                __hcb_arr
+ .text          0x00000000000d70dc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+ .data          0x00000000000d70dc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+ .bss           0x00000000000d70dc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+ .text.___default_morecore
+                0x00000000000d70dc       0x92 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d70dc                ___default_morecore
+ .text.___no_morecore
+                0x00000000000d716e        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d716e                ___no_morecore
+ .text.___default_morecore0
+                0x00000000000d7174       0x1c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d7174                ___default_morecore0
+ .text.___default_morecore1
+                0x00000000000d7190       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d7190                ___default_morecore1
+ .text.___default_morecore2
+                0x00000000000d71aa       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d71aa                ___default_morecore2
+ .text.___default_morecore3
+                0x00000000000d71c4       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d71c4                ___default_morecore3
+ .data.__D_HEAP_END_ARR
+                0x00000000000d71de       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d71de                __D_HEAP_END_ARR
+ .data.__D_HEAP_BASE_ARR
+                0x00000000000d71fe       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d71fe                __D_HEAP_BASE_ARR
+ .data.__h_inited_arr
+                0x00000000000d721e       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d721e                __h_inited_arr
+ .data.__heap_used_arr
+                0x00000000000d723e       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+                0x00000000000d723e                __heap_used_arr
+ .text          0x00000000000d725e        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+ .data          0x00000000000d725e        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+ .bss           0x00000000000d725e        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+ .text._memchr  0x00000000000d725e       0x46 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+                0x00000000000d725e                _memchr
+ .text          0x00000000000d72a4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+ .data          0x00000000000d72a4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+ .bss           0x00000000000d72a4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+ .text._memmove
+                0x00000000000d72a4      0x14e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+                0x00000000000d72a4                _memmove
+ .text          0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+ .data          0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+ .bss           0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+ .text          0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+ .data          0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+ .bss           0x00000000000d73f2        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+ .text.__Balloc
+                0x00000000000d73f2       0xc2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d73f2                __Balloc
+ .text.__Bfree  0x00000000000d74b4       0x44 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d74b4                __Bfree
+ .text.___multadd
+                0x00000000000d74f8       0xa6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d74f8                ___multadd
+ .text.___s2b   0x00000000000d759e       0xb2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d759e                ___s2b
+ .text.___hi0bits
+                0x00000000000d7650       0x60 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7650                ___hi0bits
+ .text.___lo0bits
+                0x00000000000d76b0       0x9a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d76b0                ___lo0bits
+ .text.___i2b   0x00000000000d774a       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d774a                ___i2b
+ .text.___multiply
+                0x00000000000d776a      0x14c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d776a                ___multiply
+ .text.___pow5mult
+                0x00000000000d78b6       0xfe /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d78b6                ___pow5mult
+ .text.___lshift
+                0x00000000000d79b4       0xda /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d79b4                ___lshift
+ .text.___mcmp  0x00000000000d7a8e       0x54 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7a8e                ___mcmp
+ .text.___mdiff
+                0x00000000000d7ae2       0xf4 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7ae2                ___mdiff
+ .text.___ulp   0x00000000000d7bd6       0x92 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7bd6                ___ulp
+ .text.___b2d   0x00000000000d7c68      0x14c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7c68                ___b2d
+ .text.___d2b   0x00000000000d7db4       0xdc /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7db4                ___d2b
+ .text.___ratio
+                0x00000000000d7e90       0xc2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7e90                ___ratio
+ .text.__mprec_log10
+                0x00000000000d7f52       0x52 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7f52                __mprec_log10
+ .text.___copybits
+                0x00000000000d7fa4       0x56 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7fa4                ___copybits
+ .text.___any_on
+                0x00000000000d7ffa       0x7e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000d7ffa                ___any_on
+ .text          0x00000000000d8078        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+ .data          0x00000000000d8078        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+ .bss           0x00000000000d8078        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+ .text.__putc_r
+                0x00000000000d8078       0xb6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+                0x00000000000d8078                __putc_r
+ .text._putc    0x00000000000d812e       0xb6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+                0x00000000000d812e                _putc
+ .text          0x00000000000d81e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+ .data          0x00000000000d81e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+ .bss           0x00000000000d81e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+ .text.___realloc_internal
+                0x00000000000d81e4       0xa2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+ .text._realloc0
+                0x00000000000d8286       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d8286                _realloc0
+ .text._realloc1
+                0x00000000000d82a6       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d82a6                _realloc1
+ .text._realloc2
+                0x00000000000d82c4       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d82c4                _realloc2
+ .text._realloc3
+                0x00000000000d82e2       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d82e2                _realloc3
+ .text._alloc_somewhere
+                0x00000000000d8300       0x9e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d8300                _alloc_somewhere
+ .text._realloc
+                0x00000000000d839e       0xda /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+                0x00000000000d839e                _realloc
+ .text          0x00000000000d8478        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+ .data          0x00000000000d8478        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+ .bss           0x00000000000d8478        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+ .text.___fpclassifyd
+                0x00000000000d8478       0x6c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+                0x00000000000d8478                ___fpclassifyd
+ .text          0x00000000000d84e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+ .data          0x00000000000d84e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+ .bss           0x00000000000d84e4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+ .text.___sread
+                0x00000000000d84e4       0x54 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                0x00000000000d84e4                ___sread
+ .text.___seofread
+                0x00000000000d8538        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                0x00000000000d8538                ___seofread
+ .text.___swrite
+                0x00000000000d853e       0x7a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                0x00000000000d853e                ___swrite
+ .text.___sseek
+                0x00000000000d85b8       0x64 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                0x00000000000d85b8                ___sseek
+ .text.___sclose
+                0x00000000000d861c       0x1c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+                0x00000000000d861c                ___sclose
+ .text          0x00000000000d8638        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+ .data          0x00000000000d8638        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+ .bss           0x00000000000d8638        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+ .text._strcmp  0x00000000000d8638       0x28 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+                0x00000000000d8638                _strcmp
+ .text          0x00000000000d8660       0x2a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+ .data          0x00000000000d868a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+ .bss           0x00000000000d868a        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+ .text.___ssprint_r
+                0x00000000000d868a      0x1b4 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+                0x00000000000d868a                ___ssprint_r
+ .text.__svfiprintf_r
+                0x00000000000d883e      0xd10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+                0x00000000000d883e                __svfiprintf_r
+ .text          0x00000000000d954e       0x2a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .data          0x00000000000d9578        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .bss           0x00000000000d9578        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .text.___sprint_r.part.0
+                0x00000000000d9578       0xae /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .text.___sprint_r
+                0x00000000000d9626       0x30 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+                0x00000000000d9626                ___sprint_r
+ .text.__vfiprintf_r
+                0x00000000000d9656      0xeb6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+                0x00000000000d9656                __vfiprintf_r
+ .text._vfiprintf
+                0x00000000000da50c       0x22 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+                0x00000000000da50c                _vfiprintf
+ .text.___sbprintf
+                0x00000000000da52e       0x82 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .text          0x00000000000da5b0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+ .data          0x00000000000da5b0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+ .bss           0x00000000000da5b0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+ .text.___swbuf_r
+                0x00000000000da5b0      0x138 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+                0x00000000000da5b0                ___swbuf_r
+ .text.___swbuf
+                0x00000000000da6e8       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+                0x00000000000da6e8                ___swbuf
+ .text          0x00000000000da706        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+ .data          0x00000000000da706        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+ .bss           0x00000000000da706        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+ .text.__write_r
+                0x00000000000da706       0x40 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+                0x00000000000da706                __write_r
+ .text          0x00000000000da746        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+ .data          0x00000000000da746        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+ .bss           0x00000000000da746        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+ .text._calloc  0x00000000000da746       0x3a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                0x00000000000da746                _calloc
+ .text._calloc0
+                0x00000000000da780       0x3a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                0x00000000000da780                _calloc0
+ .text._calloc1
+                0x00000000000da7ba       0x3a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                0x00000000000da7ba                _calloc1
+ .text._calloc2
+                0x00000000000da7f4       0x3a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                0x00000000000da7f4                _calloc2
+ .text._calloc3
+                0x00000000000da82e       0x3a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+                0x00000000000da82e                _calloc3
+ .text          0x00000000000da868        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+ .data          0x00000000000da868        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+ .bss           0x00000000000da868        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+ .text.__close_r
+                0x00000000000da868       0x38 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+                0x00000000000da868                __close_r
+ .text          0x00000000000da8a0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+ .data          0x00000000000da8a0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+ .bss           0x00000000000da8a0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+ .text.__fclose_r
+                0x00000000000da8a0      0x11e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+                0x00000000000da8a0                __fclose_r
+ .text._fclose  0x00000000000da9be       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+                0x00000000000da9be                _fclose
+ .text          0x00000000000da9d8        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+ .data          0x00000000000da9d8        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+ .bss           0x00000000000da9d8        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+ .text.__fputwc_r
+                0x00000000000da9d8      0x152 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+                0x00000000000da9d8                __fputwc_r
+ .text._fputwc  0x00000000000dab2a       0xa2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+                0x00000000000dab2a                _fputwc
+ .text          0x00000000000dabcc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+ .data          0x00000000000dabcc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+ .bss           0x00000000000dabcc        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+ .text._free    0x00000000000dabcc       0x54 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000dabcc                _free
+ .text.___free_internal
+                0x00000000000dac20      0x322 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000dac20                ___free_internal
+ .text._free0   0x00000000000daf42       0x22 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000daf42                _free0
+ .text._free1   0x00000000000daf64       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000daf64                _free1
+ .text._free2   0x00000000000daf84       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000daf84                _free2
+ .text._free3   0x00000000000dafa4       0x20 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x00000000000dafa4                _free3
+ .text          0x00000000000dafc4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+ .data          0x00000000000dafc4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+ .bss           0x00000000000dafc4        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+ .text.__fstat_r
+                0x00000000000dafc4       0x3c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+                0x00000000000dafc4                __fstat_r
+ .text          0x00000000000db000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+ .data          0x00000000000db000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+ .bss           0x00000000000db000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+ .text.__isatty_r
+                0x00000000000db000       0x38 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+                0x00000000000db000                __isatty_r
+ .text          0x00000000000db038        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+ .data          0x00000000000db038        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+ .bss           0x00000000000db038        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+ .text.__lseek_r
+                0x00000000000db038       0x58 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+                0x00000000000db038                __lseek_r
+ .text          0x00000000000db090        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+ .data          0x00000000000db090        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+ .bss           0x00000000000db090        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+ .text.__read_r
+                0x00000000000db090       0x40 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+                0x00000000000db090                __read_r
+ .text          0x00000000000db0d0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+ .data          0x00000000000db0d0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+ .bss           0x00000000000db0d0        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+ .text.__wcrtomb_r
+                0x00000000000db0d0       0x6e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+                0x00000000000db0d0                __wcrtomb_r
+ .text._wcrtomb
+                0x00000000000db13e       0x6e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+                0x00000000000db13e                _wcrtomb
+ .text          0x00000000000db1ac        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+ .data          0x00000000000db1ac        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+ .bss           0x00000000000db1ac        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+ .text.___ascii_wctomb
+                0x00000000000db1ac       0x30 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+                0x00000000000db1ac                ___ascii_wctomb
+ .text.__wctomb_r
+                0x00000000000db1dc       0x2e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+                0x00000000000db1dc                __wctomb_r
+ .data.___wctomb
+                0x00000000000db20a        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)
+                0x00000000000db20a                ___wctomb
+
+.load           0x00000000000db20c      0x55a
+ *libnm6408load_nmc.a:*()
+ .text          0x00000000000db20c        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .data          0x00000000000db20c        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .bss           0x00000000000db20c        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .init.stub_start
+                0x00000000000db20c        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .init.stub_end
+                0x00000000000db218        0xa /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .fini.stub_start
+                0x00000000000db222        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .fini.stub_end
+                0x00000000000db22e        0xa /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .text.reset_stub
+                0x00000000000db238      0x11c /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+                0x00000000000db238                reset
+                0x00000000000db238                __reset_stub_begin
+                0x00000000000db354                __reset_stub_limit
+ .text.init_stub
+                0x00000000000db354       0xae /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+                0x00000000000db354                hw_init_hook
+                0x00000000000db400                _nmc_vector_table
+ .stack         0x00000000000db402        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_start.o)
+ .text          0x00000000000db402        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+ .data          0x00000000000db402        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+ .bss           0x00000000000db402        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+ .text.__wrap___main
+                0x00000000000db402       0x7e /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+                0x00000000000db402                __wrap___main
+ .text.__exit   0x00000000000db480       0x12 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+ .text.__wrap__exit
+                0x00000000000db492       0x4a /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+                0x00000000000db492                __wrap__exit
+ .comment       0x00000000000db4dc        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_wrap.o)
+                                          0x6 (size before relaxing)
+ *fill*         0x00000000000db4e2        0x1 
+ .text          0x00000000000db4e4        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+ .data          0x00000000000db4e4        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+ .bss           0x00000000000db4e4        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+ .text.stop     0x00000000000db4e4       0x3c /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+                0x00000000000db4e4                stop
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stop.o)
+ .text          0x00000000000db520        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .data          0x00000000000db520        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .bss           0x00000000000db520        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._open    0x00000000000db520        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._close   0x00000000000db528        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._execve  0x00000000000db530        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db530                __execve
+ .stub._fork    0x00000000000db53c        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db53c                __fork
+ .stub._fstat   0x00000000000db548       0x10 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._getpid  0x00000000000db558        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db558                __getpid
+ .stub._isatty  0x00000000000db560       0x1e /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._kill    0x00000000000db57e        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db57e                __kill
+ .stub._link    0x00000000000db58a        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._lseek   0x00000000000db596        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._sbrk    0x00000000000db59e       0x28 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db59e                __sbrk
+ .stub._read    0x00000000000db5c6        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._stat    0x00000000000db5ce       0x10 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._times   0x00000000000db5de        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db5de                __times
+ .stub._unlink  0x00000000000db5ea        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .stub._wait    0x00000000000db5f6        0xc /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+                0x00000000000db5f6                __wait
+ .stub._write   0x00000000000db602        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .data.heap_end.1956
+                0x00000000000db60a        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .data._environ
+                0x00000000000db60c        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .data.___env   0x00000000000db60e        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_stub.o)
+ .text          0x00000000000db610        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+ .data          0x00000000000db610        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+ .bss           0x00000000000db610        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+ .text._ncl_hostSyncArray
+                0x00000000000db610       0x7c /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+                0x00000000000db610                _ncl_hostSyncArray
+ .text._ncl_hostSync
+                0x00000000000db68c       0x28 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+                0x00000000000db68c                _ncl_hostSync
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_sync.o)
+ .text          0x00000000000db6b4        0xa /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+ .data          0x00000000000db6be        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+ .bss           0x00000000000db6be        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+ .text._ncl_getBoardName
+                0x00000000000db6be        0x8 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db6be                _ncl_getBoardName
+ .text._ncl_getCoreID
+                0x00000000000db6c6        0xe /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db6c6                _ncl_getCoreID
+ .text._ncl_getClusterID
+                0x00000000000db6d4        0xe /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db6d4                _ncl_getClusterID
+ .text._ncl_getProcessorNo
+                0x00000000000db6e2       0x22 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db6e2                _ncl_getProcessorNo
+ .text._nmc_abort_handler
+                0x00000000000db704       0x60 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db704                _nmc_abort_handler
+ .rodata._BoardName
+                0x00000000000db764        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+                0x00000000000db764                _BoardName
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408load_nmc.a(nmc_aux.o)
+
+.stub           0x00000000000db766     0x5262
+ *libnm6408_stub.a:*()
+ .text          0x00000000000db766        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+ .data          0x00000000000db766        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+ .bss           0x00000000000db766        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+ .stub_stack    0x00000000000db766      0x400 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+ .stub_data     0x00000000000dbb66       0x40 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+                0x00000000000dbb66                _trap_addr
+                0x00000000000dbb67                _usr_addr
+                0x00000000000dbb68                _context
+                0x00000000000dbb7c                _do_step
+ .stub_text     0x00000000000dbba6      0x158 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(stub.o)
+                0x00000000000dbba6                _bp_handler
+                0x00000000000dbc7a                _gdb_vect_init
+                0x00000000000dbcbe                _gdb_vect_release
+                0x00000000000dbcec                _gdb_bp
+                0x00000000000dbcf2                _gdb_bp_template
+ .text          0x00000000000dbcfe      0x4c0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(breakpoints.o)
+                0x00000000000dbcfe                _bp_pull_init
+                0x00000000000dbe46                _bp_set
+                0x00000000000dc0fc                _bp_clr
+ .data          0x00000000000dc1be        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(breakpoints.o)
+ .bss           0x00000000000dc1be      0x258 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(breakpoints.o)
+ .comment       0x00000000000dc416        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(breakpoints.o)
+                                          0x6 (size before relaxing)
+ *fill*         0x00000000000dc41c        0x1 
+ .text          0x00000000000dc41e      0x2a2 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+                0x00000000000dc41e                _gdb_init_stub
+                0x00000000000dc47c                _gdb_release_stub
+                0x00000000000dc596                _getpacket
+                0x00000000000dc62e                _putpacket
+                0x00000000000dc662                _putpacket_nb
+ .data          0x00000000000dc6c0       0x10 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+                0x00000000000dc6c0                _init_stub
+                0x00000000000dc6c2                _term_stub
+                0x00000000000dc6c4                _stub_vec
+                0x00000000000dc6ca                _stub_prm
+ .bss           0x00000000000dc6d0        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+ COMMON         0x00000000000dc6d0     0x2002 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(proto.o)
+                0x00000000000dc6d0                _stub_buffer
+ .text          0x00000000000de6d2        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(regs.o)
+ .data          0x00000000000de6d2       0xac /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(regs.o)
+                0x00000000000de6d2                _lens
+                0x00000000000de77c                _regs_len
+ .bss           0x00000000000de77e        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(regs.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(regs.o)
+ .text          0x00000000000de77e     0x1254 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(rsp.o)
+                0x00000000000de77e                _async_stop
+                0x00000000000de7e8                _gdb_handler
+                0x00000000000debac                _report_exit
+ .data          0x00000000000df9d2        0x4 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(rsp.o)
+ .bss           0x00000000000df9d6       0x80 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(rsp.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(rsp.o)
+ .text          0x00000000000dfa56      0x9c0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(utilities.o)
+                0x00000000000dfa56                _hex
+                0x00000000000dfaf8                _hexToInt
+                0x00000000000dfc80                _mem2hex
+                0x00000000000dfe02                _hex2mem
+                0x00000000000dffba                _str_len
+                0x00000000000dfff2                _str_term
+                0x00000000000e006e                _str_eq
+                0x00000000000e0112                _str_inv
+                0x00000000000e01f0                _is_long_inst
+                0x00000000000e024e                _is_branch_inst
+                0x00000000000e038e                _is_delayted_inst
+ .data          0x00000000000e0416       0x10 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(utilities.o)
+                0x00000000000e0416                _hexchars
+ .bss           0x00000000000e0426        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(utilities.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(utilities.o)
+ .text          0x00000000000e0426       0x64 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs.o)
+                0x00000000000e0426                _TEMPLATE_READ
+                0x00000000000e0428                _debugReadFloatRegVec
+                0x00000000000e0442                _CODE_READ
+                0x00000000000e0458                _TEMPLATE_READ_7
+                0x00000000000e045a                _debugReadFloatRegVec_7
+                0x00000000000e0474                _CODE_READ_7
+ .data          0x00000000000e048a        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_shift.o)
+ .text          0x00000000000e048c       0x26 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_shift.o)
+                0x00000000000e048c                _TEMPLATE_READ_SCAL_1
+                0x00000000000e048e                _TEMPLATE_READ_SCAL_2
+                0x00000000000e0490                _TEMPLATE_READ_SCAL_3
+                0x00000000000e0492                _debugReadFloatRegScal
+                0x00000000000e0498                _CODE_READ_SCAL_1
+                0x00000000000e049a                _CODE_READ_SCAL_2
+                0x00000000000e049c                _CODE_READ_SCAL_3
+                0x00000000000e04a2                _TEMPLATE_WRITE_7
+                0x00000000000e04a4                _debugWriteFloatRegVec_7
+                0x00000000000e04ac                _CODE_WRITE_7
+ .text          0x00000000000e04b2      0x266 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_setup.o)
+                0x00000000000e04b2                _hardCast
+                0x00000000000e04cc                _setup_debugReadFloatRegVec
+                0x00000000000e0526                _setup_debugReadFloatRegVec_7
+                0x00000000000e0572                _setup_debugWriteFloatReg_7
+                0x00000000000e05bc                _setup_debugReadFloatRegScal
+                0x00000000000e06a0                _debugFloatRegSetup
+ .data          0x00000000000e0718        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_setup.o)
+ .bss           0x00000000000e0718        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_setup.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_setup.o)
+ .text          0x00000000000e0718      0x26e /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o)
+                0x00000000000e0718                _doubleEq
+                0x00000000000e07a6                _debugReadFloatReg
+ .data          0x00000000000e0986        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o)
+ .bss           0x00000000000e0986       0x42 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o)
+                0x00000000000e0986                _buffer7
+                0x00000000000e09c6                _count7
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408_stub.a(fpu_regs_top.o)
+
+.printx         0x00000000000e09c8      0xd96
+ *libprintx-nmc4.a:*()
+ .text          0x00000000000e09c8      0xd84 /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj)
+                0x00000000000e09c8                _getval_xu
+                0x00000000000e0a16                _getval_xs
+                0x00000000000e0a60                _itoa99
+                0x00000000000e0aaa                _min_len
+                0x00000000000e0b44                _align_format
+                0x00000000000e0c2a                _dump_xs
+                0x00000000000e0e5a                _dump_xu
+                0x00000000000e107a                _dump_8u
+                0x00000000000e10ae                _dump_8s
+                0x00000000000e10e2                _dump_16u
+                0x00000000000e1116                _dump_16s
+                0x00000000000e114a                _dump_32s
+                0x00000000000e117e                _dump_32u
+                0x00000000000e11b2                _dump_64u
+                0x00000000000e130e                _dump_64s
+                0x00000000000e146a                _dump_32f
+                0x00000000000e15f0                _dump_64f
+ .data          0x00000000000e174c        0xc /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj)
+ .bss           0x00000000000e1758        0x0 /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj)
+ .comment       0x00000000000e1758        0x6 /opt/nmc-devkit/lib/libprintx-nmc4.a(dumpx.cpp.obj)
+                                          0x6 (size before relaxing)
+
+.nmc_io         0x00000000000e1760     0x1174
+ *libnmc_io.a:*(.data* .stub* .text*)
+ .text          0x00000000000e1760       0x66 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .data          0x00000000000e17c6        0x0 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._delay_long
+                0x00000000000e17c6       0x44 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._mutexLock
+                0x00000000000e180a       0x4e /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._mutexUnlock
+                0x00000000000e1858       0x1a /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._fullBuffer
+                0x00000000000e1872       0x3c /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._needWait
+                0x00000000000e18ae       0x28 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .text._beginMessage
+                0x00000000000e18d6       0xc2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e18d6                _beginMessage
+ .text._completeMessage
+                0x00000000000e1998       0x96 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1998                _completeMessage
+ .text._killMessage
+                0x00000000000e1a2e       0x16 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1a2e                _killMessage
+ .text._waitResult
+                0x00000000000e1a44       0xe4 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1a44                _waitResult
+ .text._clearResult
+                0x00000000000e1b28       0x6a /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1b28                _clearResult
+ .text._nmc_printf
+                0x00000000000e1b92       0x86 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1b92                _nmc_printf
+ .stub._open    0x00000000000e1c18      0x240 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1c18                __open
+ .stub._close   0x00000000000e1e58       0xac /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1e58                __close
+ .stub._write   0x00000000000e1f04      0x192 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e1f04                __write
+ .stub._read    0x00000000000e2096      0x13c /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e2096                __read
+ .stub._lseek   0x00000000000e21d2       0xc2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e21d2                __lseek
+ .stub._unlink  0x00000000000e2294       0xcc /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e2294                __unlink
+ .stub._link    0x00000000000e2360      0x124 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e2360                __link
+ .stub._fstat   0x00000000000e2484      0x1b6 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e2484                __fstat
+ .stub._stat    0x00000000000e263a      0x1cc /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e263a                __stat
+ .stub._isatty  0x00000000000e2806       0xc4 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e2806                __isatty
+ .data._in_incomplete
+                0x00000000000e28ca        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .data._out_incomplete
+                0x00000000000e28cc        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .data._delay   0x00000000000e28ce        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .data._environ
+                0x00000000000e28d0        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e28d0                _environ
+ .data.___env   0x00000000000e28d2        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+                0x00000000000e28d2                ___env
+
+.libgcc         0x0000000000000200      0x6ca
+ *libgcc.a:*()
+ .text          0x0000000000000200       0x8c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(arsh32.o)
+                0x0000000000000200                ARShift32
+ .text          0x000000000000028c       0x7a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(div32.o)
+                0x00000000000002ae                UDiv32
+                0x00000000000002c0                IDiv32
+ .text          0x0000000000000306       0xac /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(div64.o)
+                0x000000000000032e                IDiv64
+                0x0000000000000394                UDiv64
+ .text          0x00000000000003b2       0x8c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(lsh32.o)
+                0x00000000000003b2                LShift32
+ .text          0x000000000000043e      0x11c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(lsh64.o)
+                0x000000000000043e                LShift64
+ .text          0x000000000000055a       0x62 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mod32.o)
+                0x000000000000055a                UMod32
+                0x0000000000000586                IMod32
+ .text          0x00000000000005bc       0x88 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mod64.o)
+                0x00000000000005bc                UMod64
+                0x00000000000005f8                IMod64
+ .text          0x0000000000000644       0x1a /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(mul32.o)
+                0x0000000000000644                Mul32
+ .text          0x000000000000065e       0x8c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(rsh32.o)
+                0x000000000000065e                RShift32
+ .data          0x00000000000006ea        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(fdiv.o)
+ .text          0x00000000000006ec       0x1e /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(fdiv.o)
+                0x00000000000006ec                FDiv
+ .text          0x000000000000070a        0x8 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(ftod.o)
+                0x000000000000070a                ConvFtoD
+ .data          0x0000000000000712        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(u64tof.o)
+ .text          0x0000000000000714        0xc /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(u64tof.o)
+                0x0000000000000714                ConvU64toF
+ .text          0x0000000000000720      0x11c /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(rsh64.o)
+                0x0000000000000720                RShift64
+ .text          0x000000000000083c        0x8 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dadd.o)
+                0x000000000000083c                DAdd
+ .text          0x0000000000000844        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dcmp.o)
+                0x0000000000000844                DCmp
+ .data          0x000000000000084e        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(ddiv.o)
+ .text          0x0000000000000850       0x48 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(ddiv.o)
+                0x0000000000000850                DDiv
+                0x0000000000000870                _fmod_yx
+ .text          0x0000000000000898        0x8 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dmul.o)
+                0x0000000000000898                DMul
+ .data          0x00000000000008a0        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dtoi32.o)
+ .text          0x00000000000008a2       0x16 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(dtoi32.o)
+                0x00000000000008a2                ConvDtoI32
+ .text          0x00000000000008b8        0x8 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(i32tod.o)
+                0x00000000000008b8                ConvI32toD
+ .text          0x00000000000008c0        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a(u32tod.o)
+                0x00000000000008c0                ConvU32toD
+
+.libint         0x00000000000008ca      0x6e6
+ *libnm6408int_nmc.a:*()
+ .text          0x00000000000008ca       0xb6 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_impl.o)
+                0x00000000000008f4                _ic_handler_template
+                0x00000000000008fc                _ic_default_handler
+                0x0000000000000900                _ic_flush_all
+                0x0000000000000916                _ic_per_intr_flush
+                0x0000000000000926                _ic_core_intr_flush_of
+                0x000000000000092a                _ic_core_intr_flush_ei
+                0x000000000000092e                _ic_core_intr_flush_per
+                0x0000000000000932                _ic_core_intr_enable
+                0x0000000000000936                _ic_core_intr_disable
+                0x000000000000093a                _ic_per_intr_enable
+                0x000000000000094c                _ic_per_intr_disable
+                0x0000000000000954                _ic_per_set_high_prior
+                0x000000000000095c                _ic_per_set_low_prior
+                0x0000000000000964                _ic_per_disable_all
+                0x000000000000096c                _ic_per_get_enabled
+                0x0000000000000970                _ic_per_get_low_prior
+                0x0000000000000974                _ic_per_get_requests
+                0x0000000000000978                _ic_core_get_intr
+                0x000000000000097c                _ic_core_get_pswr
+ .data          0x0000000000000980        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_impl.o)
+ .bss           0x0000000000000980        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_impl.o)
+ .text          0x0000000000000980        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+ .data          0x0000000000000980        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+ .bss           0x0000000000000980        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+ .text._ic_set_handler
+                0x0000000000000980       0x40 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x0000000000000980                _ic_set_handler
+ .text._ic_get_handler
+                0x00000000000009c0       0x12 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x00000000000009c0                _ic_get_handler
+ .text._ic_clear_handler
+                0x00000000000009d2       0x16 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x00000000000009d2                _ic_clear_handler
+ .text._ic_core_get_enabled
+                0x00000000000009e8        0xe /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x00000000000009e8                _ic_core_get_enabled
+ .text._ic_core_intr_flush
+                0x00000000000009f6       0x5e /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x00000000000009f6                _ic_core_intr_flush
+ .text._ic_core_get_requests
+                0x0000000000000a54       0x2e /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x0000000000000a54                _ic_core_get_requests
+ .text._ic_core_get_per_num
+                0x0000000000000a82       0x22 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x0000000000000a82                _ic_core_get_per_num
+ .data._ic_args_table
+                0x0000000000000aa4       0x20 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x0000000000000aa4                _ic_args_table
+ .data._ic_vect_table
+                0x0000000000000ac4       0x20 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                0x0000000000000ac4                _ic_vect_table
+ .comment       0x0000000000000ae4        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(inter_nmc.o)
+                                          0x6 (size before relaxing)
+ *fill*         0x0000000000000aea        0x1 
+ .text          0x0000000000000aec        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .data          0x0000000000000aec        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .bss           0x0000000000000aec        0x0 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .text.___timer0_irq_handler
+                0x0000000000000aec       0x74 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000aec                ___timer0_irq_handler
+ .text.startup.___timers_init
+                0x0000000000000b60       0x66 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000b60                ___timers_init
+ .text.exit.___timers_exem
+                0x0000000000000bc6       0x3a /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000bc6                ___timers_exem
+ .text._free_wdt
+                0x0000000000000c00       0x2e /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000c00                _free_wdt
+ .text._free_tmr
+                0x0000000000000c2e       0x34 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000c2e                _free_tmr
+ .text._times   0x0000000000000c62       0x70 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000c62                _times
+ .text._clock   0x0000000000000cd2       0xa6 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000cd2                _clock
+ .text._clock_gettime
+                0x0000000000000d78      0x232 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+                0x0000000000000d78                _clock_gettime
+ .data.__jiffies
+                0x0000000000000faa        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .data._check_ticks
+                0x0000000000000fac        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .data._ticks   0x0000000000000fae        0x2 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnm6408int_nmc.a(times_nmc.o)
+
+.text           0x0000000000000fb0      0x3c8
+ *(.text)
+ .text          0x0000000000000fb0       0x68 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o
+                0x0000000000000fb8                _result_code
+                0x0000000000000fba                loadStackAddr
+                0x0000000000000fbc                start
+                0x0000000000000fe2                begin_prog
+                0x000000000000100a                __exit
+ .text          0x0000000000001018      0x360 /tmp/cchF80GN.o
+                0x0000000000001018                __Z4facti
+                0x000000000000106e                __Z3foov
+                0x000000000000107a                __Z12cache_enableb
+
+.data           0x0000000000004000        0x8
+ *(.data)
+ .data          0x0000000000004000        0x8 /tmp/cchF80GN.o
+                0x0000000000004000                _buffer_in_data
+                0x0000000000004004                _buffer_foo
+
+.stack          0x0000000000004008      0x800
+ *(.stack)
+ .stack         0x0000000000004008      0x800 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o
+                0x0000000000004008                STACK
+
+.bss            0x0000000000008000        0x7
+ *(.bss)
+ .bss           0x0000000000008000        0x4 /tmp/cchF80GN.o
+                0x0000000000008000                _buffer_in_bss
+ .bss           0x0000000000008004        0x0 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ COMMON         0x0000000000008004        0x1 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+                0x0000000000008004                _errno
+ *fill*         0x0000000000008005        0x1 
+ COMMON         0x0000000000008006        0x1 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+                0x0000000000008006                ___free_hook
+
+.noinit.data    0x0000000000008008        0x4
+ .noinit.data   0x0000000000008008        0x4 /tmp/cchF80GN.o
+                0x0000000000008008                _buffn
+
+.heap8          0x000000000000800c        0x0
+ .heap8         0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap9          0x000000000000800c        0x0
+ .heap9         0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap10         0x000000000000800c        0x0
+ .heap10        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap11         0x000000000000800c        0x0
+ .heap11        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap12         0x000000000000800c        0x0
+ .heap12        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap13         0x000000000000800c        0x0
+ .heap13        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap14         0x000000000000800c        0x0
+ .heap14        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.heap15         0x000000000000800c        0x0
+ .heap15        0x000000000000800c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+
+.bss.imu0
+ *(.bss.imu0)
+ *(.bss.imu0)
+
+.bss.imu1
+ *(.bss.imu1)
+ *(.bss.imu1)
+
+.bss.imu2
+ *(.bss.imu2)
+ *(.bss.imu2)
+
+.bss.imu3
+ *(.bss.imu3)
+ *(.bss.imu3)
+
+.bss.imu4
+ *(.bss.imu4)
+ *(.bss.imu4)
+
+.bss.imu5
+ *(.bss.imu5)
+ *(.bss.imu5)
+
+.bss.imu6
+ *(.bss.imu6)
+ *(.bss.imu6)
+
+.bss.imu7
+ *(.bss.imu7)
+ *(.bss.imu7)
+
+.bss.emi        0x00000000000e28d4        0x8
+ *(.bss.*)
+ .bss.data      0x00000000000e28d4        0x4 /tmp/cchF80GN.o
+                0x00000000000e28d4                _buff456
+ .bss.a.3287    0x00000000000e28d8        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .bss.i.3286    0x00000000000e28da        0x2 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ *(.bss.*)
+
+.text.imu0      0x0000000000001378      0xed0
+ *(.text.imu0)
+ .text.imu0     0x0000000000001378      0xed0 /tmp/cchF80GN.o
+                0x0000000000001378                __main
+
+.text.imu1      0x0000000000004808       0x56
+ *(.text.imu1)
+ .text.imu1     0x0000000000004808       0x56 /tmp/cchF80GN.o
+                0x0000000000004808                __Z8fact_imui
+
+.text.imu2
+ *(.text.imu2)
+
+.text.imu3
+ *(.text.imu3)
+
+.text.imu4
+ *(.text.imu4)
+
+.text.imu5
+ *(.text.imu5)
+
+.text.imu6
+ *(.text.imu6)
+
+.text.imu7
+ *(.text.imu7)
+
+.text.emi       0x00000000000e28dc       0x56
+ *(.text.*)
+ .text.emi      0x00000000000e28dc       0x56 /tmp/cchF80GN.o
+                0x00000000000e28dc                __Z8fact_emii
+
+.bsst           0x00000000000e2932        0x6
+ .bsst          0x00000000000e2932        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crt0.o
+                0x00000000000e2932                __bss_table_start
+
+.rodata.__global_impure_ptr
+                0x00000000000e2938        0x2
+ .rodata.__global_impure_ptr
+                0x00000000000e2938        0x2 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+                0x00000000000e2938                __global_impure_ptr
+
+.rodata.zeroes.4023
+                0x00000000000e293a       0x10
+ .rodata.zeroes.4023
+                0x00000000000e293a       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+
+.rodata.blanks.4022
+                0x00000000000e294a       0x10
+ .rodata.blanks.4022
+                0x00000000000e294a       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+
+.rodata.zeroes.4038
+                0x00000000000e295a       0x10
+ .rodata.zeroes.4038
+                0x00000000000e295a       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+
+.rodata.blanks.4037
+                0x00000000000e296a       0x10
+ .rodata.blanks.4037
+                0x00000000000e296a       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+
+.rodata.___sf_fake_stderr
+                0x00000000000e297a        0xa
+ .rodata.___sf_fake_stderr
+                0x00000000000e297a        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000e297a                ___sf_fake_stderr
+
+.rodata.___sf_fake_stdout
+                0x00000000000e2984        0xa
+ .rodata.___sf_fake_stdout
+                0x00000000000e2984        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000e2984                ___sf_fake_stdout
+
+.rodata.___sf_fake_stdin
+                0x00000000000e298e        0xa
+ .rodata.___sf_fake_stdin
+                0x00000000000e298e        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+                0x00000000000e298e                ___sf_fake_stdin
+
+.rodata._oneLShift
+                0x00000000000e2998        0xc
+ .rodata._oneLShift
+                0x00000000000e2998        0xc /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+                0x00000000000e2998                _oneLShift
+
+.rodata.p05.2514
+                0x00000000000e29a4        0x4
+ .rodata.p05.2514
+                0x00000000000e29a4        0x4 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+
+.rodata.___mprec_tinytens
+                0x00000000000e29a8        0xa
+ .rodata.___mprec_tinytens
+                0x00000000000e29a8        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000e29a8                ___mprec_tinytens
+
+.rodata.___mprec_bigtens
+                0x00000000000e29b2        0xa
+ .rodata.___mprec_bigtens
+                0x00000000000e29b2        0xa /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000e29b2                ___mprec_bigtens
+
+.rodata.___mprec_tens
+                0x00000000000e29bc       0x32
+ .rodata.___mprec_tens
+                0x00000000000e29bc       0x32 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+                0x00000000000e29bc                ___mprec_tens
+
+.rodata.zeroes.3967
+                0x00000000000e29ee       0x10
+ .rodata.zeroes.3967
+                0x00000000000e29ee       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+
+.rodata.blanks.3966
+                0x00000000000e29fe       0x10
+ .rodata.blanks.3966
+                0x00000000000e29fe       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+
+.rodata.zeroes.3981
+                0x00000000000e2a0e       0x10
+ .rodata.zeroes.3981
+                0x00000000000e2a0e       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+
+.rodata.blanks.3980
+                0x00000000000e2a1e       0x10
+ .rodata.blanks.3980
+                0x00000000000e2a1e       0x10 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+
+.data.imu0      0x0000000000002248      0x404
+ *(.data.imu0)
+ .data.imu0     0x0000000000002248      0x404 /tmp/cchF80GN.o
+                0x0000000000002248                _buff_im0
+                0x0000000000002648                _buff123
+
+.data.imu1      0x000000000000485e      0x400
+ *(.data.imu1)
+ .data.imu1     0x000000000000485e      0x400 /tmp/cchF80GN.o
+                0x000000000000485e                _buff_im1
+
+.data.imu2      0x000000000000800c      0x400
+ *(.data.imu2)
+ .data.imu2     0x000000000000800c      0x400 /tmp/cchF80GN.o
+                0x000000000000800c                _buff_im2
+
+.data.imu3
+ *(.data.imu3)
+
+.data.imu4
+ *(.data.imu4)
+
+.data.imu5
+ *(.data.imu5)
+
+.data.imu6
+ *(.data.imu6)
+
+.data.imu7
+ *(.data.imu7)
+
+.data.emi       0x00000000000e2a2e      0x400
+ *(.data.*)
+ .data.emi      0x00000000000e2a2e      0x400 /tmp/cchF80GN.o
+                0x00000000000e2a2e                _buff_emi
+
+.rpc_services.bss
+                0x00000000000e2e2e     0x1000
+ *(.rpc_services.bss)
+ .rpc_services.bss
+                0x00000000000e2e2e     0x1000 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+
+.rpc_services   0x00000000000e3e2e        0xe
+ *(.rpc_services)
+ .rpc_services  0x00000000000e3e2e        0xe /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+
+.heap           0x000000000000264c     0x19b4
+ *(.heap)
+ .heap          0x000000000000264c     0x1000 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x000000000000264c                __heap
+                0x0000000000004000                . = (ORIGIN (NMMB0) + 0x3e00)
+ *fill*         0x000000000000364c      0x9b4 
+                0x0000000000004000                __HEAP_0_END = .
+
+.heap1          0x0000000000004c5e     0x33a2
+ *(.heap1)
+ .heap1         0x0000000000004c5e     0x1000 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x0000000000004c5e                __heap1
+                0x0000000000008000                . = (ORIGIN (NMMB1) + 0x4000)
+ *fill*         0x0000000000005c5e     0x23a2 
+                0x0000000000008000                __HEAP_1_END = .
+
+.heap2          0x000000000000840c     0x3bf4
+ *(.heap2)
+ .heap2         0x000000000000840c        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x000000000000840c                __heap2
+                0x000000000000c000                . = (ORIGIN (NMMB2) + 0x4000)
+ *fill*         0x000000000000840c     0x3bf4 
+                0x000000000000c000                __HEAP_2_END = .
+
+.heap3          0x000000000000c000     0x4000
+ *(.heap3)
+ .heap3         0x000000000000c000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x000000000000c000                __heap3
+                0x0000000000010000                . = (ORIGIN (NMMB3) + 0x4000)
+ *fill*         0x000000000000c000     0x4000 
+                0x0000000000010000                __HEAP_3_END = .
+
+.heap4          0x0000000000010000     0x4000
+ *(.heap4)
+ .heap4         0x0000000000010000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x0000000000010000                __heap4
+                0x0000000000014000                . = (ORIGIN (NMMB4) + 0x4000)
+ *fill*         0x0000000000010000     0x4000 
+                0x0000000000014000                __HEAP_4_END = .
+
+.heap5          0x0000000000014000     0x4000
+ *(.heap5)
+ .heap5         0x0000000000014000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x0000000000014000                __heap5
+                0x0000000000018000                . = (ORIGIN (NMMB5) + 0x4000)
+ *fill*         0x0000000000014000     0x4000 
+                0x0000000000018000                __HEAP_5_END = .
+
+.heap6          0x0000000000018000     0x4000
+ *(.heap6)
+ .heap6         0x0000000000018000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x0000000000018000                __heap6
+                0x000000000001c000                . = (ORIGIN (NMMB6) + 0x4000)
+ *fill*         0x0000000000018000     0x4000 
+                0x000000000001c000                __HEAP_6_END = .
+
+.heap7          0x000000000001c000     0x4000
+ *(.heap7)
+ .heap7         0x000000000001c000        0x0 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memory.o)
+                0x000000000001c000                __heap7
+                0x0000000000020000                . = (ORIGIN (NMMB7) + 0x4000)
+ *fill*         0x000000000001c000     0x4000 
+                0x0000000000020000                __HEAP_7_END = .
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libstdc++.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libm.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libsemihost.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libc.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/nmc4-float/libgcc.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libsemihost.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libc.a
+LOAD /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/crtn.o
+OUTPUT(testd.abs elf32-nmc)
+
+.debug_frame    0x0000000000000000       0x26
+ .debug_frame   0x0000000000000000       0x26 /tmp/cchF80GN.o
+
+.debug_info     0x0000000000000000      0x147
+ .debug_info    0x0000000000000000      0x147 /tmp/cchF80GN.o
+
+.debug_abbrev   0x0000000000000000       0x37
+ .debug_abbrev  0x0000000000000000       0x37 /tmp/cchF80GN.o
+
+.debug_loc      0x0000000000000000       0x2c
+ .debug_loc     0x0000000000000000       0x2c /tmp/cchF80GN.o
+
+.debug_aranges  0x0000000000000000        0xe
+ .debug_aranges
+                0x0000000000000000        0xe /tmp/cchF80GN.o
+
+.debug_ranges   0x0000000000000000        0xa
+ .debug_ranges  0x0000000000000000        0xa /tmp/cchF80GN.o
+
+.debug_line     0x0000000000000000       0x71
+ .debug_line    0x0000000000000000       0x71 /tmp/cchF80GN.o
+
+.debug_str      0x0000000000000000        0x0
+ .debug_str     0x0000000000000000        0x0 /tmp/cchF80GN.o
+
+.comment        0x0000000000000000        0x6
+ .comment       0x0000000000000000        0x6 /tmp/cchF80GN.o
+                                          0x6 (size before relaxing)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module/board-nm_card/lib/libnmc_io.a(io_stub.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-atexit.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-exit.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-impure.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-printf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putchar.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-puts.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-reent.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-sprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcpy.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strlen.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strncpy.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vsnprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wsetup.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__atexit.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-__call_atexit.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-dtoa.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fflush.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-findfp.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fvwrite.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fwalk.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-locale.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-makebuf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-malloc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mem_dumb.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memchr.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-memmove.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-mprec.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-putc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-realloc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-s_fpclassify.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-stdio.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-strcmp.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-svfiprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-vfiprintf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wbuf.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-writer.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-calloc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-closer.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fclose.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fputwc.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-free.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-fstatr.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-isattyr.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-lseekr.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-readr.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wcrtomb.o)
+ .comment       0x0000000000000000        0x6 /usr/local/rc_module_nmc4_toolchain/bin/../lib/gcc/nmc/4.8.3/../../../../nmc/lib/nmc4-float/libg.a(lib_a-wctomb_r.o)

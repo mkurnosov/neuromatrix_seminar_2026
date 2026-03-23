@@ -1,0 +1,14 @@
+#!/bin/sh
+
+RCM_HOME=/usr/local/rc_module
+RCM_BOARD="nm_card"
+RCM_BOARD_PATH=$RCM_HOME/board-$RCM_BOARD
+
+export PATH=$RCM_HOME/$RCM_BOARD/bin:$PATH
+export LD_LIBRARY_PATH=$RCM_HOME/$RCM_BOARD/lib:$LD_LIBRARY_PATH
+unset LANG
+
+make ARM_CROSS_COMPILE="arm-none-eabi-" NMC_CROSS_COMPILE="nmc-" BOARD=$RCM_BOARD BOARD_PATH=$RCM_BOARD_PATH
+
+
+
